@@ -1,3 +1,6 @@
+/* Polices hébergées sur le site (plus rapide que Google Fonts) */
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url(/assets/fonts/manrope-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
 
 /* ============================================================
    CLÉ IPTV — Design system « Bleu nuit & Turquoise »
@@ -782,7 +785,7 @@ p:last-child{margin-bottom:0;}
 .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:52px;}
 .footer-brand .logo{margin-bottom:16px;}
 .footer-brand p{color:var(--muted-light);font-size:.93rem;max-width:320px;}
-.footer-col h5{
+.footer-col h5,.footer-col .footer-title{
   font-family:"Manrope",sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.12em;
   text-transform:uppercase;color:#fff;margin:0 0 18px;
 }
@@ -1408,3 +1411,12 @@ p:last-child{margin-bottom:0;}
 @media (prefers-reduced-motion:reduce){
   .wa-launcher,.wa-panel,.wa-teaser{transition:none;}
 }
+
+/* ---- Lisibilité (contraste AA) ---- */
+.sec-light .eyebrow,.sec-white .eyebrow{color:#0A6F71;}
+.sec-light .eyebrow::before,.sec-white .eyebrow::before{background:#0A6F71;}
+.plan:not(.plan--featured) .plan-price .amount{color:#0E8E90;}
+.plan:not(.plan--featured) .conn-hint em,.plan:not(.plan--featured) .plan-bonus,.post-tag{color:#0A6F71;}
+
+/* ---- Vitesse : le navigateur ne dessine les sections du bas qu'à l'approche ---- */
+main > .section,.final-cta{content-visibility:auto;contain-intrinsic-size:auto 900px;}
