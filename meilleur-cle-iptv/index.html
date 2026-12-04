@@ -47,6 +47,20 @@
 .sp-art img{max-width:100%;height:auto}
 .sp-art figure.sp-fig{margin:26px 0;padding:0}.sp-art figure.sp-fig img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
 .sp-art .sp-meta{font-size:14px;opacity:.7;margin:0 0 26px}
+.sp-art .sp-hero{position:relative;text-align:center;margin:0 auto 30px;padding:38px 22px 34px;border-radius:26px;overflow:hidden;
+background:radial-gradient(120% 100% at 50% 0%,color-mix(in srgb,var(--sp-accent,#e50914) 24%,transparent),transparent 72%);
+border:1px solid color-mix(in srgb,var(--sp-accent,#e50914) 28%,transparent)}
+.sp-art .sp-kick{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;font-size:12.5px;font-weight:800;
+letter-spacing:.09em;text-transform:uppercase;line-height:1.2;color:var(--sp-accent,#e50914);
+background:color-mix(in srgb,var(--sp-accent,#e50914) 13%,transparent);border:1px solid color-mix(in srgb,var(--sp-accent,#e50914) 45%,transparent);margin:0 0 20px}
+.sp-art .sp-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px color-mix(in srgb,currentColor 25%,transparent)}
+.sp-art .sp-hero h1{font-size:clamp(32px,5.4vw,58px);line-height:1.06;font-weight:900;letter-spacing:-.028em;margin:0 auto;max-width:820px;text-wrap:balance}
+.sp-art .sp-hero h1 .sp-h1b{display:block;margin-top:12px;font-size:.6em;line-height:1.2;font-weight:800;letter-spacing:-.01em;color:var(--sp-accent,#e50914)}
+.sp-art .sp-hero h1::after{content:"";display:block;width:76px;height:5px;border-radius:5px;margin:24px auto 0;
+background:linear-gradient(90deg,var(--sp-accent,#e50914),color-mix(in srgb,var(--sp-accent,#e50914) 35%,transparent))}
+.sp-art .sp-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sp-art .sp-sub{font-size:clamp(17px,2.1vw,20px);line-height:1.6;opacity:.85;max-width:680px;margin:20px auto 0;text-wrap:pretty}
+@media(max-width:600px){.sp-art .sp-hero{padding:28px 16px 26px;border-radius:20px}}
 .sp-art .sp-cta{display:inline-block;margin-top:14px;padding:12px 22px;border:2px solid currentColor;border-radius:10px;font-weight:700;text-decoration:none}
 </style>
 </head>
@@ -85,8 +99,24 @@
   </div>
 </header>
 <main class="sp-art"><article>
-<h1>Meilleur Clé IPTV : choisissez l&#x27;abonnement qui vous correspond</h1>
-</article></main>
+<header class="sp-hero" style="--sp-accent:rgb(24,198,200)"><span class="sp-kick">Offres &amp; tarifs · 2026</span><h1>Meilleur Clé IPTV<span class="sp-h1b"><span class="sp-vh">: </span>choisissez l&#x27;abonnement qui vous correspond</span></h1><p class="sp-sub">Meilleur clé IPTV : 4 formules de 12 à 24 mois, 25 000+ chaînes, VOD 4K, activation en 5 minutes et support 24/7 en français. Choisissez votre abonnement.</p></header>
+</article><script id="sp-fix-js">(function(){var m=document.querySelector("main.sp-art");if(!m)return;
+function rgb(el){var c=getComputedStyle(el).backgroundColor,a=c&&c.match(/[\d.]+/g);if(!a||a.length<3)return null;
+if(a.length>3&&parseFloat(a[3])<.5)return null;return[+a[0],+a[1],+a[2]]}
+function bar(){var h=null,e,p,ys=[8,36,70],i;
+for(i=0;i<ys.length&&!h;i++){e=document.elementFromPoint(Math.round(innerWidth/2),ys[i]);
+for(;e&&e!==document.body&&e!==document.documentElement;e=e.parentElement){p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")h=e}}
+if(!h){e=document.querySelector("body>header,header,body>nav");if(e){p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")h=e}}
+return h}
+function fix(){var h=bar();if(!h||h.contains(m)||m.contains(h))return;var r=h.getBoundingClientRect();
+if(r.height<=0||r.height>220||r.width<innerWidth*.6)return;
+if(getComputedStyle(h).position==="fixed"){m.style.paddingTop=Math.round(r.bottom+44)+"px"}
+if(!rgb(h)){var b=rgb(document.body)||rgb(document.documentElement);
+if(!b){var t=getComputedStyle(m).color.match(/[\d.]+/g)||[0,0,0];b=(+t[0]+ +t[1]+ +t[2])/3>128?[10,12,18]:[255,255,255]}
+h.style.backgroundColor="rgba("+b[0]+","+b[1]+","+b[2]+",.92)";h.style.webkitBackdropFilter="blur(16px)";h.style.backdropFilter="blur(16px)";
+var d=(b[0]+b[1]+b[2])/3<128;h.style.boxShadow="0 1px 0 rgba("+(d?"255,255,255,.1":"0,0,0,.1")+")"}}
+fix();document.addEventListener("DOMContentLoaded",fix);addEventListener("load",fix);addEventListener("resize",fix)})();</script>
+</main>
 <div id="sp-plans" class="sp-plans"><section class="section sec-light" id="tarifs">
   <div class="container container--wide">
     
@@ -248,23 +278,7 @@
 <p>Choisissez votre formule ci-dessus, réglez le nombre d&#x27;écrans et recevez vos accès par e-mail en quelques minutes. Plus de 25 000 chaînes, 100 000 films et séries, une qualité jusqu&#x27;en 4K, sans engagement, avec un support francophone disponible 24h/24 pour vous aider à chaque étape.</p>
 <p class="sp-more"><strong>Nos autres pages d'offres :</strong> <a href="/iptv-france-pas-cher/">iptv france pas cher</a> · <a href="/avis-cle-iptv/">avis cle iptv</a></p>
 <p><a class="sp-cta" href="/">Voir nos offres →</a></p>
-</article><script id="sp-fix-js">(function(){var m=document.querySelector("main.sp-art");if(!m)return;
-function rgb(el){var c=getComputedStyle(el).backgroundColor,a=c&&c.match(/[\d.]+/g);if(!a||a.length<3)return null;
-if(a.length>3&&parseFloat(a[3])<.5)return null;return[+a[0],+a[1],+a[2]]}
-function bar(){var h=null,e,p,ys=[8,36,70],i;
-for(i=0;i<ys.length&&!h;i++){e=document.elementFromPoint(Math.round(innerWidth/2),ys[i]);
-for(;e&&e!==document.body&&e!==document.documentElement;e=e.parentElement){p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")h=e}}
-if(!h){e=document.querySelector("body>header,header,body>nav");if(e){p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")h=e}}
-return h}
-function fix(){var h=bar();if(!h||h.contains(m)||m.contains(h))return;var r=h.getBoundingClientRect();
-if(r.height<=0||r.height>220||r.width<innerWidth*.6)return;
-if(getComputedStyle(h).position==="fixed"){m.style.paddingTop=Math.round(r.bottom+44)+"px"}
-if(!rgb(h)){var b=rgb(document.body)||rgb(document.documentElement);
-if(!b){var t=getComputedStyle(m).color.match(/[\d.]+/g)||[0,0,0];b=(+t[0]+ +t[1]+ +t[2])/3>128?[10,12,18]:[255,255,255]}
-h.style.backgroundColor="rgba("+b[0]+","+b[1]+","+b[2]+",.92)";h.style.webkitBackdropFilter="blur(16px)";h.style.backdropFilter="blur(16px)";
-var d=(b[0]+b[1]+b[2])/3<128;h.style.boxShadow="0 1px 0 rgba("+(d?"255,255,255,.1":"0,0,0,.1")+")"}}
-fix();document.addEventListener("DOMContentLoaded",fix);addEventListener("load",fix);addEventListener("resize",fix)})();</script>
-</main>
+</article></main>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
