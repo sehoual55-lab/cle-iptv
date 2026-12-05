@@ -82,11 +82,11 @@ CERTIFICAT SSL
 À COMPLÉTER AVANT LA MISE EN LIGNE
 ----------------------------------
   1. NUMÉRO DE TÉLÉPHONE
-     +1 661-541-3954 est un exemple, présent dans l'en-tête, le pied
+     +44 7412 820613 est un exemple, présent dans l'en-tête, le pied
      de page et le bouton d'appel de chaque page.
      Rechercher/Remplacer dans tous les .html :
-       - texte affiché : +1 661-541-3954
-       - liens d'appel : tel:+16615413954
+       - texte affiché : +44 7412 820613
+       - liens d'appel : tel:+447412820613
 
   2. TARIFS (index.html, section TARIFS)
      Sur chaque formule :

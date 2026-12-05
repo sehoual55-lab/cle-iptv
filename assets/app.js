@@ -367,7 +367,7 @@
          var msg = 'Commande Clé IPTV%0A' + sumPlan.textContent + '%0A' + sumConn.textContent +
                    '%0ATotal : ' + sumPrice.textContent + '%0A' + fullname + '%0A' + email +
                    '%0A' + $('#dialcode').value + ' ' + phone + '%0APaiement : ' + selectedPay;
-         window.location.href = 'https://wa.me/16615413954?text=' + msg;                        */
+         window.location.href = 'https://wa.me/447412820613?text=' + msg;                        */
 
       form.style.display = 'none';
       success.classList.add('show');
@@ -400,7 +400,7 @@
    Injecté automatiquement sur toutes les pages.
    ============================================================ */
 (function () {
-  var WA_NUMBER  = '16615413954';                 /* numéro WhatsApp (format international, sans +) */
+  var WA_NUMBER  = '447412820613';                 /* numéro WhatsApp (format international, sans +) */
   var WA_NAME    = 'Clé IPTV';
   var WA_STATUS  = 'En ligne · réponse en quelques minutes';
   var WA_GREET   = 'Bonjour 👋<br>Une question sur nos abonnements ou besoin d\'aide pour l\'installation ? Écrivez-nous, on vous répond tout de suite.';
