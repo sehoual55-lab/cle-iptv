@@ -20,26 +20,26 @@
     {
       "name": "BRONZE",
       "price": "39,99 EUR",
-      "duration": "12 mois",
+      "duration": "12 mois + 3 offerts",
       "perMonth": "3,33 EUR"
     },
     {
       "name": "GOLD",
       "price": "49,99 EUR",
-      "duration": "15 mois",
-      "perMonth": "2,78 EUR"
+      "duration": "15 mois + 3 offerts",
+      "perMonth": "3,33 EUR"
     },
     {
       "name": "PLATINUM",
       "price": "59,99 EUR",
-      "duration": "15 mois",
-      "perMonth": "3,33 EUR"
+      "duration": "15 mois + 3 offerts",
+      "perMonth": "4,00 EUR"
     },
     {
       "name": "EXCLUSIVE",
       "price": "84,99 EUR",
       "duration": "24 mois",
-      "perMonth": "3,15 EUR"
+      "perMonth": "3,54 EUR"
     }
   ],
   "pricingPage": "https://www.cle-iptv.store/#tarifs"

@@ -225,14 +225,14 @@
     var plans = $$('.plan');
     if (!grid || !plans.length) { return; }
 
-    var MAX_CONN = 5;                                   /* connexions maximum */
-    var DISCOUNT = parseFloat(grid.getAttribute('data-discount')) || 0.15;
+    var MAX_CONN = 10;                                   /* connexions maximum */
+    var DISCOUNT = parseFloat(grid.getAttribute('data-discount')) || 0.10;
 
     eur = function (n) { return n.toFixed(2).replace('.', ','); };
     planTotal = function (plan) {
       var base  = parseFloat(plan.getAttribute('data-base'));
       var count = parseInt(plan.getAttribute('data-count') || '1', 10);
-      return base * (1 + (count - 1) * (1 - DISCOUNT));  /* 1re connexion plein tarif */
+      return count <= 1 ? base : Math.round((Math.round(base * (1 + (count - 1) * (1 - DISCOUNT))) - 0.01) * 100) / 100;  /* 1re connexion plein tarif */
     };
 
     function refresh(plan) {
