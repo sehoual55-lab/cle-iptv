@@ -29,18 +29,18 @@ contact (en-tête, pied de page, boutons CTA, page contact, pages légales)
 pointent vers WhatsApp :
 
 ```
-https://wa.me/447412836986?text=<message pré-rempli>
+https://wa.me/16615413954?text=<message pré-rempli>
 ```
 
 ### Changer le numéro
 
-1. Remplacer `447412836986` partout dans les `.html` **et** dans `assets/app.js` :
+1. Remplacer `16615413954` partout dans les `.html` **et** dans `assets/app.js` :
 
    ```bash
-   grep -rl '447412836986' . | xargs sed -i '' 's/447412836986/NOUVEAU_NUMERO/g'   # macOS
+   grep -rl '16615413954' . | xargs sed -i '' 's/16615413954/NOUVEAU_NUMERO/g'   # macOS
    ```
 
-2. Remplacer aussi le numéro affiché `+44 7412 836986` (en-tête, pied de page,
+2. Remplacer aussi le numéro affiché `+1 (661) 541-3954` (en-tête, pied de page,
    page contact, mentions légales).
 
 ---
