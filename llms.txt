@@ -6,7 +6,7 @@ Abonnements : BRONZE 39,99 € / 12 mois · GOLD 49,99 € / 15 mois · PLATINUM
 
 ## Pages principales
 
-- [Accueil & tarifs](https://www.cle-iptv.store/): présentation du service et des 4 formules d'abonnement
+- [Accueil & tarifs](https://www.cle-iptv.store/cle-iptv-abonnement): présentation du service et des 4 formules d'abonnement
 - [Catalogue](https://www.cle-iptv.store/catalogue): chaînes, films et séries inclus
 - [Appareils compatibles](https://www.cle-iptv.store/appareils): Smart TV, Android, iOS, box, ordinateur + guide d'installation
 - [Fonctionnement](https://www.cle-iptv.store/fonctionnement): comment la clé IPTV s'active, étape par étape
@@ -22,7 +22,7 @@ Abonnements : BRONZE 39,99 € / 12 mois · GOLD 49,99 € / 15 mois · PLATINUM
 - [Clé IPTV chez Boulanger : clé HDMI, boîtier ou rien du tout ?](https://www.cle-iptv.store/cle-iptv-boulanger): Clé HDMI, boîtier ou simple application sur votre Smart TV : ce qu'il faut acheter (ou pas) au rayon clé TV de Boulanger.
 - [Clé IPTV Auchan : bien acheter sa clé TV en hypermarché](https://www.cle-iptv.store/cle-iptv-auchan): Promos en rayon, carte fidélité, modèles Vega OS : la check-list à lire sur la boîte avant d'acheter une clé TV en hypermarché.
 - [Clé USB IPTV : ça existe vraiment ?](https://www.cle-iptv.store/cle-usb-iptv): Clé USB, clé HDMI ou simple code ? Pourquoi une clé USB ne suffit pas, ce que vendent ces annonces et la solution qui marche.
-- [Clé IPTV abonnement : prix, formules et comment choisir](https://www.cle-iptv.store/cle-iptv-abonnement): les 4 formules, coût par mois, prix multi-écrans, souscription, pièges à éviter
+- [Clé IPTV abonnement : prix, formules et comment choisir](https://www.cle-iptv.store/guide-cle-iptv-abonnement): les 4 formules, coût par mois, prix multi-écrans, souscription, pièges à éviter
 - [Abonnement clé IPTV 12, 15 ou 24 mois](https://www.cle-iptv.store/abonnement-cle-iptv-12-24-mois): quelle durée est la plus rentable
 - [Renouveler son abonnement clé IPTV](https://www.cle-iptv.store/renouveler-abonnement-cle-iptv): renouveler sans rien réinstaller
 - [Clé IPTV : c'est quoi et comment l'activer ?](https://www.cle-iptv.store/cle-iptv-cest-quoi): définition, clé physique vs code, prix, activation en 3 étapes

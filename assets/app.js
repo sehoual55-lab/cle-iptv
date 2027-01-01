@@ -47,7 +47,7 @@
       var raw  = a.getAttribute('href') || '';
       if (raw.indexOf('#') !== -1) { return; }   /* les liens vers une ancre ne sont pas « la page » */
       var href = raw.split('#')[0];
-      if (href && href === here) {
+      if (href && (href === here || href === '/' + here)) {
         a.classList.add('is-active');
         a.setAttribute('aria-current', 'page');
       }

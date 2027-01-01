@@ -3,14 +3,32 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/abonnements", "destination": "/#tarifs", "permanent": true }
+    {
+      "source": "/",
+      "destination": "/cle-iptv-abonnement",
+      "statusCode": 301
+    },
+    {
+      "source": "/abonnements",
+      "destination": "/cle-iptv-abonnement#tarifs",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/cle-iptv-abonnement",
+      "destination": "/index.html"
     }
   ]
 }
