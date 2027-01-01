@@ -6,7 +6,7 @@
     {
       "source": "/",
       "destination": "/cle-iptv-abonnement",
-      "statusCode": 301
+      "statusCode": 307
     },
     {
       "source": "/abonnements",
