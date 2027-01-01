@@ -6,7 +6,7 @@
     {
       "source": "/",
       "destination": "/cle-iptv-abonnement",
-      "statusCode": 307
+      "statusCode": 301
     },
     {
       "source": "/abonnements",
@@ -27,7 +27,7 @@
   ],
   "rewrites": [
     {
-      "source": "/x-home-test",
+      "source": "/cle-iptv-abonnement",
       "destination": "/"
     }
   ]
