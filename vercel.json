@@ -27,8 +27,8 @@
   ],
   "rewrites": [
     {
-      "source": "/cle-iptv-abonnement",
-      "destination": "/index.html"
+      "source": "/x-home-test",
+      "destination": "/"
     }
   ]
 }
